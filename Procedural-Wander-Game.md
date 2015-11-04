@@ -5,6 +5,8 @@ A first person character controller goes into portals that lead to generated wor
 ## pros
 
 * easy for collaborators to jump in and make part of the game
+  * could split it up like Jodorowsky's Dune, where each artist got a planet/faction
+    ![](http://cdn.thedailybeast.com/content/dailybeast/articles/2014/03/19/jodorowsky-s-dune-and-the-allure-of-the-unmade-masterpiece/jcr:content/image.crop.800.500.jpg/46507411.cached.jpg)
 * low committal threshold - no big features need to be in place
   * don't need to worry about game mechanics etc
 * clojure powered landscapes
