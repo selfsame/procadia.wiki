@@ -24,6 +24,7 @@ A first person character controller goes into portals that lead to generated wor
 * deterministic/seed-based generation or (rand)?
   * deterministic/seed-based cooler
     ![](http://i.imgur.com/rB3G3zU.png)
+    * we would just need ```seeded``` versions of ```rand```, ```rand-int``` and ```rand-nth```, no?
   * rand easier
 
 ## references
