@@ -12,6 +12,7 @@ A first person character controller goes into portals that lead to generated wor
 * clojure powered landscapes
   * can have lots of fun just mushing cubes around
     ![](https://pbs.twimg.com/media/CS7a439XIAAWdbQ.png)
+    (made in Arcadia)
       * also get colliders for free when using cubes/cube-based meshes
 
 ## cons
