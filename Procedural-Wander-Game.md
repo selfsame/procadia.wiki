@@ -14,5 +14,5 @@ A first person character controller goes into portals that lead to generated wor
 
 ## references
 
-*http://panoramic.al/
-*https://twitter.com/timsgardner/status/596151752539435008
+* http://panoramic.al/
+* https://twitter.com/timsgardner/status/596151752539435008
