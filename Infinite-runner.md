@@ -1,5 +1,3 @@
-_infinite runner_
-
 The player is flying through a procedural landscape, switching between rails with 'left' and 'right' controls, avoiding dead ends and obstacles, and collecting point balls.
 
 The rails are infinite beziere curves generated on the fly.  Landscapes are generated via a framework that provides geometry arguments for the section to be used by a collaborator to construct scenery.
