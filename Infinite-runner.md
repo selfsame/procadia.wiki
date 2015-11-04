@@ -1,6 +1,6 @@
 The player is flying through a procedural landscape, switching between rails with 'left' and 'right' controls, avoiding dead ends and obstacles, and collecting point balls.
 
-The rails are infinite beziere curves generated on the fly.  Landscapes are generated via a framework that provides geometry arguments for the section to be used by a collaborator to construct scenery.
+The rails are infinite _**cubic hermite splines**_ curves generated on the fly.  Landscapes are generated via a framework that provides geometry arguments for the section to be used by a collaborator to construct scenery.
 
 > similar to [Procedural-Wander-Game](https://github.com/selfsame/procadia/wiki/Procedural-Wander-Game) but with more requirements for how the world is generated
 
