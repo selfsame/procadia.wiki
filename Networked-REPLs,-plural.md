@@ -6,6 +6,8 @@ Could just have a single camera on a single machine that's running the game and 
 
 Another option is that the only point of synchronization is the scene graph, which gets diffed and updated every frame somehow. So everyone's running their own environment, but other things are coming in over the wire too. Would doubtless lead to lots of weird glitchy state things, but that might be fun too in this context.
 
+May also be able to do a split-screen thing ala the Oculus camera, then just send one half to one person and the other half to the other. Could even rig it up with two monitors on one machine, think Ramsey's done something like this before.
+
 # pros
 * Would be completely awesome
 * Actually can't do it in another system
