@@ -1,6 +1,6 @@
 1 environment, n repls. Hilarity ensues.
 ![](http://www.grotesque.com/new_vmm_images/Metaverse2_800pxw.jpg)
-It would be pretty easy to support multiple REPLs with their own coordinates into the namespace system and so on. Tricky part would be streaming the game state to multiple frontends, since Unity only allows one active camera to the best of my knowledge. If we could get this working though it would be soooo cool.
+It would be pretty easy to support multiple REPLs with their own coordinates into the namespace system and so on. Tricky part would be streaming the game state to multiple frontends, since Unity only allows one active camera to the best of my knowledge. 
 
 # pros
 * Would be completely awesome
