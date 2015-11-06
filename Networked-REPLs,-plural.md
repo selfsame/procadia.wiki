@@ -4,6 +4,8 @@ It would be pretty easy to support multiple REPLs with their own coordinates int
 
 Could just have a single camera on a single machine that's running the game and the shared monitor, then multiple REPLs, taking data from everyone's laptop as they send commands over (so, laptops would be the equivalent of game controllers). Huge limitation and kind of lame, in light of what we could do if everyone had their own 3D camera, but negates the multiple camera problem. 
 
+Another option is that the only point of synchronization is the scene graph, which gets diffed and updated every frame somehow. So everyone's running their own environment, but other things are coming in over the wire too. Would doubtless lead to lots of weird glitchy state things, but that might be fun too in this context.
+
 # pros
 * Would be completely awesome
 * Actually can't do it in another system
