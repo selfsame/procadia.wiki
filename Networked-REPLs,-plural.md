@@ -2,7 +2,7 @@
 ![](http://www.grotesque.com/new_vmm_images/Metaverse2_800pxw.jpg)
 It would be pretty easy to support multiple REPLs with their own coordinates into the namespace system and so on. Tricky part would be streaming the game state to multiple frontends, since Unity only allows one active camera to the best of my knowledge.
 
-Could just have a single camera, multiple REPLs. Like top-down sort of thing. Huge limitation and kind of lame, in light of what we could do if everyone had their own 3D camera, but negates the multiple camera problem. 
+Could just have a single camera on a single machine that's running the game and the shared monitor, then multiple REPLs, taking data from everyone's laptop as they send commands over (so, laptops would be the equivalent of game controllers). Like top-down sort of thing. Huge limitation and kind of lame, in light of what we could do if everyone had their own 3D camera, but negates the multiple camera problem. 
 
 # pros
 * Would be completely awesome
