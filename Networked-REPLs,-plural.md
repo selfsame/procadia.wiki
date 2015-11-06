@@ -8,6 +8,8 @@ Another option is that the only point of synchronization is the scene graph, whi
 
 May also be able to do a split-screen thing ala the Oculus camera, then just send one half to one person and the other half to the other. Could even rig it up with two monitors on one machine, think Ramsey's done something like this before.
 
+Another way to do it would be to have some _purely_ functional (no rand, for instance) subset of Arcadia that interacts with the environment in a totally locked-down way such that if we stream the sequence of commands to different computers we really do get exactly the same environment on each one.
+
 # pros
 * Would be completely awesome
 * Actually can't do it in another system
