@@ -1,6 +1,8 @@
 1 environment, n repls. Hilarity ensues.
 ![](http://www.grotesque.com/new_vmm_images/Metaverse2_800pxw.jpg)
-It would be pretty easy to support multiple REPLs with their own coordinates into the namespace system and so on. Tricky part would be streaming the game state to multiple frontends, since Unity only allows one active camera to the best of my knowledge. 
+It would be pretty easy to support multiple REPLs with their own coordinates into the namespace system and so on. Tricky part would be streaming the game state to multiple frontends, since Unity only allows one active camera to the best of my knowledge.
+
+Could just have a single camera, multiple REPLs on one machine; like top-down sort of thing. Huge limitation and kind of lame, but negates the multiple camera problem.
 
 # pros
 * Would be completely awesome
@@ -15,4 +17,3 @@ It would be pretty easy to support multiple REPLs with their own coordinates int
 * users have to be arcadia hackers
   * but that might work for recruitment!
 * still need to gamify or funify or something
-
