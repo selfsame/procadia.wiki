@@ -1,5 +1,6 @@
 1 environment, n repls. Hilarity ensues.
 ![](http://www.grotesque.com/new_vmm_images/Metaverse2_800pxw.jpg)
+Would be pretty easy to support multiple 
 
 # pros
 * Actually can't do it in another system
@@ -9,3 +10,9 @@
   * including security stuff
 
 # cons
+* users have to be arcadia hackers
+  * but that might work for recruitment!
+* still need to gamify or funify or something
+
+# questions
+* 
