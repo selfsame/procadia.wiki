@@ -27,3 +27,4 @@ Could be a multiplayer game, where the last person to take off their headset win
 
 * https://www.youtube.com/watch?v=qMkg5p905Sc
 * https://www.youtube.com/watch?v=9bicp18fgIA
+* http://media.steampowered.com/apps/valve/2013/Team_Fortress_in_VR_GDC.pdf
