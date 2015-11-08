@@ -1,2 +1,2 @@
-![](http://s3.amazonaws.com/archiver.selfsamegames.com/full%5C/1878x1026_4617ffa21ea9f15543ab84d37ec3a43e.jpg)
-![](http://s3.amazonaws.com/archiver.selfsamegames.com/full%5C/1884x1014_ead5df4fb4ee79af2b67a0ad2d1e5dbb.jpg)
+![](http://s3.amazonaws.com/archiver.selfsamegames.com/full/1878x1026_4617ffa21ea9f15543ab84d37ec3a43e.jpg)
+![](http://s3.amazonaws.com/archiver.selfsamegames.com/full/1884x1014_ead5df4fb4ee79af2b67a0ad2d1e5dbb.jpg)
