@@ -1,3 +1,22 @@
+# Shading
+
+* World made of object color, vertex colors, lighting
+* Avoid textures, but when used keep crisp to mimic vertex coloring.
+* generic shaders
+  * [Assets/shaders/vertex-shadow.shader](https://github.com/selfsame/procadia/blob/master/Assets/shaders/vertex-shadow.shader)
+  * [Assets/shaders/vertex-shadow-diffuse.shader](https://github.com/selfsame/procadia/blob/master/Assets/shaders/vertex-shadow-diffuse.shader)
+    * (allows changing instance base color that blends with vertex layer)
+
+
+
+
+![](http://selfsamegames.com/temp/artdesign/1.png)
+![](http://selfsamegames.com/temp/artdesign/2.png)
+![](http://selfsamegames.com/temp/artdesign/3.png)
+![](http://selfsamegames.com/temp/artdesign/4.png)
+![](http://selfsamegames.com/temp/artdesign/5.jpg)
+![](http://selfsamegames.com/temp/artdesign/6.png)
+
 
 # Blender workflow:
 
@@ -39,21 +58,5 @@
 
 ![](http://selfsamegames.com/temp/artdesign/fbx.png)
 
-# Shading
+![](http://selfsamegames.com/temp/artdesign/res.png)
 
-* World made of object color, vertex colors, lighting
-* Avoid textures, but when used keep crisp to mimic vertex coloring.
-* generic shaders
-  * [Assets/shaders/vertex-shadow.shader](https://github.com/selfsame/procadia/blob/master/Assets/shaders/vertex-shadow.shader)
-  * [Assets/shaders/vertex-shadow-diffuse.shader](https://github.com/selfsame/procadia/blob/master/Assets/shaders/vertex-shadow-diffuse.shader)
-    * (allows changing instance base color that blends with vertex layer)
-
-
-
-
-![](http://selfsamegames.com/temp/artdesign/1.png)
-![](http://selfsamegames.com/temp/artdesign/2.png)
-![](http://selfsamegames.com/temp/artdesign/3.png)
-![](http://selfsamegames.com/temp/artdesign/4.png)
-![](http://selfsamegames.com/temp/artdesign/5.jpg)
-![](http://selfsamegames.com/temp/artdesign/6.png)
