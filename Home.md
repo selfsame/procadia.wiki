@@ -35,7 +35,7 @@
 
 @selfsame
 
-[Visual Design Doc](https://github.com/selfsame/procadia/wiki/VR-Infinite-Roller-Coaster)
+[Visual Design Doc](https://github.com/selfsame/procadia/wiki/Art-Design)
 
 ## Biome Generation Toolkit
 
